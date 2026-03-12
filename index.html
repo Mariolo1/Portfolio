@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Mariusz Grabowski</title>
+  <meta name="description" content="Portfolio online — Mariusz Grabowski. DevOps, Docker, monitoring, aplikacje webowe, AI, energetyka i analizy techniczne." />
+  <style>
+    :root{
+      --bg:#020617;
+      --panel:#0f172a;
+      --panel2:#111827;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --line:#1f2937;
+      --accent:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,Segoe UI,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    .wrap{max-width:1100px;margin:0 auto;padding:32px 20px}
+    .hero{
+      display:grid;
+      grid-template-columns:1.4fr .8fr;
+      gap:28px;
+      align-items:center;
+      padding:40px 0 24px;
+    }
+    .pill{
+      display:inline-block;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:6px 14px;
+      color:var(--muted);
+      font-size:14px;
+      margin-bottom:14px;
+    }
+    h1{font-size:56px;line-height:1.05;margin:0 0 14px}
+    h2{font-size:34px;margin:0 0 16px}
+    h3{font-size:22px;margin:0 0 10px}
+    p{margin:0 0 10px}
+    .lead{font-size:20px;color:#cbd5e1;max-width:760px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .btn{
+      display:inline-block;
+      text-decoration:none;
+      padding:12px 18px;
+      border-radius:18px;
+      font-weight:700;
+      font-size:14px;
+      transition:.2s ease;
+    }
+    .btn.primary{background:var(--accent);color:#0f172a}
+    .btn.secondary{border:1px solid var(--line);color:var(--text)}
+    .btn:hover{transform:translateY(-1px)}
+    .card,.section-card{
+      background:rgba(15,23,42,.88);
+      border:1px solid var(--line);
+      border-radius:24px;
+      box-shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    .card{padding:22px}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .mini{
+      background:rgba(30,41,59,.7);
+      border-radius:18px;
+      padding:16px;
+    }
+    .mini.full{grid-column:1/-1}
+    .label{font-size:13px;color:var(--muted)}
+    .value{font-size:20px;font-weight:700;margin-top:6px}
+    .section{padding:18px 0}
+    .section-card{padding:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    ul.clean{list-style:none;padding:0;margin:14px 0 0}
+    ul.clean li{
+      background:rgba(30,41,59,.65);
+      border-radius:16px;
+      padding:12px 14px;
+      margin-bottom:10px;
+      color:#cbd5e1;
+    }
+    .tags{display:flex;flex-wrap:wrap;gap:10px}
+    .tag{
+      border:1px solid var(--line);
+      background:rgba(15,23,42,.8);
+      border-radius:999px;
+      padding:8px 14px;
+      font-size:14px;
+      color:#e2e8f0;
+    }
+    .footer-cta{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:28px;
+      margin-bottom:24px;
+    }
+    .muted{color:var(--muted)}
+    footer{
+      padding:18px 0 30px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    @media (max-width: 860px){
+      .hero,.grid-3,.grid-2,.mini-grid{grid-template-columns:1fr}
+      h1{font-size:40px}
+      h2{font-size:28px}
+      .mini.full{grid-column:auto}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <div class="pill">Portfolio online</div>
+        <h1>Mariusz Grabowski</h1>
+        <p class="lead">
+          Łączę technologie, automatykę, analizę danych i praktyczne wdrożenia.
+          Tworzę rozwiązania z obszaru DevOps, monitoringu, aplikacji webowych,
+          AI oraz projektów energetyczno-inżynieryjnych.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="https://www.linkedin.com/in/mariusz-g-695a5351/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn secondary" href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="mini-grid">
+          <div class="mini">
+            <div class="label">Obszary</div>
+            <div class="value">Tech + Engineering</div>
+          </div>
+          <div class="mini">
+            <div class="label">Styl pracy</div>
+            <div class="value">Praktyczne wdrożenia</div>
+          </div>
+          <div class="mini full">
+            <div class="label">Specjalizacja</div>
+            <div class="value">Monitoring, Docker, automatyzacja, aplikacje webowe, analiza danych energetycznych</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-card">
+        <h2>O mnie</h2>
+        <p class="muted">
+          Buduję rozwiązania na styku oprogramowania, infrastruktury i zastosowań biznesowych.
+          Pracuję zarówno nad projektami cyfrowymi — od backendu i frontendu po deployment —
+          jak i nad zagadnieniami technicznymi związanymi z monitoringiem, energetyką oraz
+          analizą danych operacyjnych. Stawiam na rozwiązania, które są użyteczne, mierzalne
+          i gotowe do realnego wdrożenia.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Główne obszary działalności</h2>
+      <div class="grid-3">
+        <div class="section-card">
+          <h3>AI / Data / Monitoring</h3>
+          <ul class="clean">
+            <li>Systemy monitoringu sieci i usług z alertowaniem oraz diagnostyką awarii.</li>
+            <li>Aplikacje do analizy danych, raportowania i automatyzacji procesów.</li>
+            <li>Integracje backend + frontend + bazy danych + deployment na serwerach Linux.</li>
+          </ul>
+        </div>
+        <div class="section-card">
+          <h3>DevOps / Docker / Cloud</h3>
+          <ul class="clean">
+            <li>Budowa i utrzymanie kontenerów Docker oraz środowisk wieloarchitekturnych.</li>
+            <li>CI/CD, automatyzacja wdrożeń, konfiguracja usług na Ubuntu i zdalnych VM.</li>
+            <li>Bezpieczne, odtwarzalne środowiska dla aplikacji webowych i usług API.</li>
+          </ul>
+        </div>
+        <div class="section-card">
+          <h3>Energetyka / Inżynieria / EDA</h3>
+          <ul class="clean">
+            <li>Analiza zużycia energii, profilów mocy i danych pomiarowych.</li>
+            <li>Wsparcie projektów technicznych związanych z agregatami, zasilaniem i automatyką.</li>
+            <li>Przygotowanie analiz, raportów i narzędzi wspierających decyzje techniczne i biznesowe.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Wybrane projekty</h2>
+      <div class="grid-2">
+        <div class="section-card">
+          <h3>Career Guide</h3>
+          <p class="muted">Projekt webowy łączący frontend, backend i uwierzytelnianie użytkowników w nowoczesnym stacku aplikacyjnym.</p>
+        </div>
+        <div class="section-card">
+          <h3>Smart JustJoinIT</h3>
+          <p class="muted">Pipeline do pobierania, przetwarzania i udostępniania danych o ofertach pracy przez API i bazę danych.</p>
+        </div>
+        <div class="section-card">
+          <h3>Internet Control / Auto Ping Watch</h3>
+          <p class="muted">System monitoringu dostępności Internetu i sieci z alertami oraz logiką diagnostyczną LAN / WAN / Internet.</p>
+        </div>
+        <div class="section-card">
+          <h3>DJ AI</h3>
+          <p class="muted">Aplikacja do pracy z muzyką i automatyzacją miksowania, łącząca backend API, frontend i przetwarzanie audio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Kompetencje</h2>
+      <div class="tags">
+        <span class="tag">Docker</span>
+        <span class="tag">Linux / Ubuntu</span>
+        <span class="tag">Python</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">React</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">CI/CD</span>
+        <span class="tag">Monitoring</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Automatyzacja</span>
+        <span class="tag">Analiza danych</span>
+        <span class="tag">Energetyka</span>
+      </div>
+    </section>
+
+    <section class="section" id="kontakt">
+      <div class="footer-cta">
+        <h2>Kontakt</h2>
+        <p class="muted">
+          Szukasz osoby do projektu technologicznego, wdrożenia, analizy technicznej
+          albo współpracy na styku IT i inżynierii? Najprościej skontaktować się przez LinkedIn.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="https://www.linkedin.com/in/mariusz-g-695a5351/" target="_blank" rel="noopener noreferrer">Przejdź do profilu LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Portfolio przygotowane do publikacji na GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
